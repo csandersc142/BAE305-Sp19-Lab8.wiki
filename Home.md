@@ -8,17 +8,41 @@ The purpose of this lab was to learn about the use of transistors as switches an
 # Materials
 
 1x DC Power Supply
+
+
 1x Breadboard
+
+
 3 Different Resistors: 270 Ohms, 1K Ohms, and 2.2 Ohms
+
+
 1x 1K potentiometer
+
+
 1x Push Button
+
+
 1x LED Bulb
+
+
 1x Circuit Fan
+
+
 1x TIP-31C Transistor
+
+
 1x Diode
+
+
 1x Redboard
+
+
 Arduino Program
+
+
 1x Micro-USB Cord
+
+
 Various Wires
 
 
